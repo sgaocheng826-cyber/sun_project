@@ -1,6 +1,6 @@
 import pytest
 
-from math_utils import add, factorial
+from math_utils import add, factorial, multiply
 
 
 def test_add_positive():

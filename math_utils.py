@@ -5,6 +5,11 @@ def add(a: int, b: int) -> int:
     return a + b
 
 
+def multiply(a: int, b: int) -> int:
+    """整数乘法（用于分支练习：仅在 feature/multiply 分支包含此函数）。"""
+    return a * b
+
+
 def factorial(n: int) -> int:
     if n < 0:
         raise ValueError("n 必须为非负整数")
